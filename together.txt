@@ -1,0 +1,1 @@
+The main idea of my capstone project is using F1 race data, analise the two recent regulations and make predictions on race strategy using ML
